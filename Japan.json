@@ -1,0 +1,677 @@
+{
+    "citydict": [
+        {
+            "id": 3,
+            "name": "Tokyo 1",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.47705214133049,
+                "longitude": 139.5794069311718
+            },
+            "population": 37296281,
+            "timezone": "GMT7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Tokyo 2",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.85347794657962,
+                "longitude": 138.6896274190474
+            },
+            "population": 37153247,
+            "timezone": "GMT3",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Tokyo 3",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.60824109174345,
+                "longitude": 139.58673448200048
+            },
+            "population": 37597025,
+            "timezone": "GMT-8",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 18,
+            "name": "Tokyo 4",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.513317346358015,
+                "longitude": 139.12449900701853
+            },
+            "population": 37121433,
+            "timezone": "GMT6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 23,
+            "name": "Tokyo 5",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.67261889467992,
+                "longitude": 139.73393973655166
+            },
+            "population": 37195407,
+            "timezone": "GMT-7",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 28,
+            "name": "Tokyo 6",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.20939384348318,
+                "longitude": 139.49085887300376
+            },
+            "population": 37483496,
+            "timezone": "GMT2",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 33,
+            "name": "Tokyo 7",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.52046205488016,
+                "longitude": 139.6905012123644
+            },
+            "population": 37215725,
+            "timezone": "GMT10",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 38,
+            "name": "Tokyo 8",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.33772265668602,
+                "longitude": 139.2899705604846
+            },
+            "population": 37014145,
+            "timezone": "GMT11",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 43,
+            "name": "Tokyo 9",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.81596343430068,
+                "longitude": 140.2156494108108
+            },
+            "population": 37409247,
+            "timezone": "GMT0",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 48,
+            "name": "Tokyo 10",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.17498923323295,
+                "longitude": 140.070552268082
+            },
+            "population": 37699014,
+            "timezone": "GMT2",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 53,
+            "name": "Tokyo 11",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.15153496519757,
+                "longitude": 140.15148363346455
+            },
+            "population": 37567247,
+            "timezone": "GMT1",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 58,
+            "name": "Tokyo 12",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.12561145913769,
+                "longitude": 139.61211952793352
+            },
+            "population": 37874707,
+            "timezone": "GMT11",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 63,
+            "name": "Tokyo 13",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.54259570956327,
+                "longitude": 140.2589330315555
+            },
+            "population": 37171361,
+            "timezone": "GMT-3",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 68,
+            "name": "Tokyo 14",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.71602069830415,
+                "longitude": 139.18499448618073
+            },
+            "population": 37533291,
+            "timezone": "GMT-3",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 73,
+            "name": "Tokyo 15",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.08873622897754,
+                "longitude": 140.35978509695968
+            },
+            "population": 36904133,
+            "timezone": "GMT11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 78,
+            "name": "Tokyo 16",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.37352221462979,
+                "longitude": 140.51815281985915
+            },
+            "population": 37381404,
+            "timezone": "GMT11",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 83,
+            "name": "Tokyo 17",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.0246973560793,
+                "longitude": 139.76914053304773
+            },
+            "population": 37889687,
+            "timezone": "GMT-11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 88,
+            "name": "Tokyo 18",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.49299119511773,
+                "longitude": 138.8504686787375
+            },
+            "population": 37293231,
+            "timezone": "GMT4",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 93,
+            "name": "Tokyo 19",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.73916249824924,
+                "longitude": 139.6809846171855
+            },
+            "population": 37619442,
+            "timezone": "GMT6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 98,
+            "name": "Tokyo 20",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.43283165115907,
+                "longitude": 140.4447944014796
+            },
+            "population": 37509669,
+            "timezone": "GMT6",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 103,
+            "name": "Tokyo 21",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.67056915910287,
+                "longitude": 139.76187556671422
+            },
+            "population": 37562677,
+            "timezone": "GMT-2",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 108,
+            "name": "Tokyo 22",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.52006192213259,
+                "longitude": 140.1176150167191
+            },
+            "population": 37280066,
+            "timezone": "GMT9",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 113,
+            "name": "Tokyo 23",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.93131239988075,
+                "longitude": 139.61744906748902
+            },
+            "population": 36950743,
+            "timezone": "GMT-3",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 118,
+            "name": "Tokyo 24",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.97993804308796,
+                "longitude": 140.28064254074351
+            },
+            "population": 37744891,
+            "timezone": "GMT-6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 123,
+            "name": "Tokyo 25",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.25021806648322,
+                "longitude": 139.56410192966024
+            },
+            "population": 37742708,
+            "timezone": "GMT-1",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 128,
+            "name": "Tokyo 26",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.67562631427975,
+                "longitude": 138.67380099982145
+            },
+            "population": 37100863,
+            "timezone": "GMT2",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 133,
+            "name": "Tokyo 27",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.0261782166153,
+                "longitude": 139.27664676217535
+            },
+            "population": 37003781,
+            "timezone": "GMT-12",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 138,
+            "name": "Tokyo 28",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.44512119382027,
+                "longitude": 140.01864743292853
+            },
+            "population": 36970927,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 143,
+            "name": "Tokyo 29",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.861095453035986,
+                "longitude": 140.3857852452516
+            },
+            "population": 37468365,
+            "timezone": "GMT8",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 148,
+            "name": "Tokyo 30",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.96234812109499,
+                "longitude": 139.0533521557928
+            },
+            "population": 37401807,
+            "timezone": "GMT-12",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 153,
+            "name": "Tokyo 31",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.54768922775497,
+                "longitude": 139.1756084947154
+            },
+            "population": 37473066,
+            "timezone": "GMT10",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 158,
+            "name": "Tokyo 32",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.93141296891694,
+                "longitude": 139.46484320868376
+            },
+            "population": 37471740,
+            "timezone": "GMT10",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 163,
+            "name": "Tokyo 33",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.30706475222477,
+                "longitude": 139.6446662186161
+            },
+            "population": 37526160,
+            "timezone": "GMT-2",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 168,
+            "name": "Tokyo 34",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.79006212332399,
+                "longitude": 140.50807023316418
+            },
+            "population": 37412452,
+            "timezone": "GMT-2",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 173,
+            "name": "Tokyo 35",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 36.001374767730844,
+                "longitude": 140.05388528342104
+            },
+            "population": 37207710,
+            "timezone": "GMT-7",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 178,
+            "name": "Tokyo 36",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.44475509156555,
+                "longitude": 140.20053200260952
+            },
+            "population": 37079465,
+            "timezone": "GMT5",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 183,
+            "name": "Tokyo 37",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.86734878590031,
+                "longitude": 140.6241486664014
+            },
+            "population": 37674344,
+            "timezone": "GMT-1",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 188,
+            "name": "Tokyo 38",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 34.901034795323156,
+                "longitude": 138.8095170938941
+            },
+            "population": 37419130,
+            "timezone": "GMT2",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 193,
+            "name": "Tokyo 39",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.584515873580095,
+                "longitude": 140.21774236309074
+            },
+            "population": 37131578,
+            "timezone": "GMT-8",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 198,
+            "name": "Tokyo 40",
+            "country": "Japan",
+            "coordinates": {
+                "latitude": 35.86669131796057,
+                "longitude": 139.79803259650294
+            },
+            "population": 37374475,
+            "timezone": "GMT-5",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        }
+    ]
+}

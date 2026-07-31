@@ -1,0 +1,3596 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "New York 1",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.541639985121776,
+        "longitude": -73.8757967472119
+      },
+      "population": 7868136,
+      "timezone": "GMT0",
+      "elevation": 2886,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "London 1",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.43223885605803,
+        "longitude": 0.22653423801373443
+      },
+      "population": 9676643,
+      "timezone": "GMT-7",
+      "elevation": 1852,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Tokyo 1",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.47705214133049,
+        "longitude": 139.5794069311718
+      },
+      "population": 37296281,
+      "timezone": "GMT7",
+      "elevation": 2492,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Paris 1",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.578845196496324,
+        "longitude": 2.7158750566789025
+      },
+      "population": 2436215,
+      "timezone": "GMT8",
+      "elevation": 2177,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Sydney 1",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.68946392162188,
+        "longitude": 151.64460719848088
+      },
+      "population": 5472011,
+      "timezone": "GMT6",
+      "elevation": 1459,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "New York 2",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.91230935269956,
+        "longitude": -73.85171253086682
+      },
+      "population": 8686240,
+      "timezone": "GMT7",
+      "elevation": 707,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "London 2",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.018968619140544,
+        "longitude": 0.019553158883964278
+      },
+      "population": 10130184,
+      "timezone": "GMT-1",
+      "elevation": 306,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Tokyo 2",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.85347794657962,
+        "longitude": 138.6896274190474
+      },
+      "population": 37153247,
+      "timezone": "GMT3",
+      "elevation": 1063,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Paris 2",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.7411990687624,
+        "longitude": 2.6155284005176567
+      },
+      "population": 1692225,
+      "timezone": "GMT-12",
+      "elevation": 2486,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Sydney 2",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.428433997250515,
+        "longitude": 152.1814204118879
+      },
+      "population": 5223016,
+      "timezone": "GMT7",
+      "elevation": 963,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "New York 3",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.01051146720933,
+        "longitude": -74.67184345316413
+      },
+      "population": 7971074,
+      "timezone": "GMT1",
+      "elevation": 178,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "London 3",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.105712308492706,
+        "longitude": -0.38510995276745763
+      },
+      "population": 9253252,
+      "timezone": "GMT-1",
+      "elevation": 2084,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Tokyo 3",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.60824109174345,
+        "longitude": 139.58673448200048
+      },
+      "population": 37597025,
+      "timezone": "GMT-8",
+      "elevation": 2390,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Paris 3",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.73520701202388,
+        "longitude": 2.67728647092438
+      },
+      "population": 1794107,
+      "timezone": "GMT11",
+      "elevation": 1279,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Sydney 3",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.15339500023038,
+        "longitude": 152.1952309865791
+      },
+      "population": 4905045,
+      "timezone": "GMT-3",
+      "elevation": 300,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "New York 4",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.97539855754783,
+        "longitude": -74.44562408589174
+      },
+      "population": 7867745,
+      "timezone": "GMT7",
+      "elevation": 943,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "London 4",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.63581329957563,
+        "longitude": 0.6432008747045811
+      },
+      "population": 9522063,
+      "timezone": "GMT4",
+      "elevation": 2438,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Tokyo 4",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.513317346358015,
+        "longitude": 139.12449900701853
+      },
+      "population": 37121433,
+      "timezone": "GMT6",
+      "elevation": 2805,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Paris 4",
+      "country": "France",
+      "coordinates": {
+        "latitude": 47.88772265765532,
+        "longitude": 1.679180379992947
+      },
+      "population": 1675576,
+      "timezone": "GMT5",
+      "elevation": 228,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Sydney 4",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.582243874483694,
+        "longitude": 150.91960791172284
+      },
+      "population": 5028369,
+      "timezone": "GMT-11",
+      "elevation": 543,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "New York 5",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.99443145052324,
+        "longitude": -73.8135181426207
+      },
+      "population": 8741060,
+      "timezone": "GMT3",
+      "elevation": 1532,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "London 5",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.763645675677296,
+        "longitude": -0.9692312498239545
+      },
+      "population": 9346681,
+      "timezone": "GMT0",
+      "elevation": 2637,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Tokyo 5",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.67261889467992,
+        "longitude": 139.73393973655166
+      },
+      "population": 37195407,
+      "timezone": "GMT-7",
+      "elevation": 2931,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Paris 5",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.0246691595919,
+        "longitude": 2.3245970868672714
+      },
+      "population": 1918975,
+      "timezone": "GMT6",
+      "elevation": 1855,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Sydney 5",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.38715295144961,
+        "longitude": 151.2196791587963
+      },
+      "population": 4937624,
+      "timezone": "GMT-12",
+      "elevation": 2148,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "New York 6",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.042541930334735,
+        "longitude": -74.93499573705887
+      },
+      "population": 8224137,
+      "timezone": "GMT9",
+      "elevation": 1535,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "London 6",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.14818079992176,
+        "longitude": -0.3995458688823895
+      },
+      "population": 9968879,
+      "timezone": "GMT1",
+      "elevation": 1404,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Tokyo 6",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.20939384348318,
+        "longitude": 139.49085887300376
+      },
+      "population": 37483496,
+      "timezone": "GMT2",
+      "elevation": 2318,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Paris 6",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.55716788163062,
+        "longitude": 1.5509208383350241
+      },
+      "population": 2457262,
+      "timezone": "GMT7",
+      "elevation": 2052,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Sydney 6",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.116054253273305,
+        "longitude": 151.45580107569322
+      },
+      "population": 5066717,
+      "timezone": "GMT-8",
+      "elevation": 1963,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "New York 7",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.16119532146068,
+        "longitude": -73.30244795039036
+      },
+      "population": 8627075,
+      "timezone": "GMT1",
+      "elevation": 1102,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "London 7",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.20172695203323,
+        "longitude": 0.8277809379502793
+      },
+      "population": 9466049,
+      "timezone": "GMT-6",
+      "elevation": 843,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Tokyo 7",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.52046205488016,
+        "longitude": 139.6905012123644
+      },
+      "population": 37215725,
+      "timezone": "GMT10",
+      "elevation": 11,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Paris 7",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.76689338119353,
+        "longitude": 2.6600085560118654
+      },
+      "population": 2190361,
+      "timezone": "GMT-6",
+      "elevation": 650,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Sydney 7",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.51107537729569,
+        "longitude": 152.08836237570992
+      },
+      "population": 5131901,
+      "timezone": "GMT-8",
+      "elevation": 2821,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "New York 8",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.94645658422489,
+        "longitude": -73.33460399714829
+      },
+      "population": 8810330,
+      "timezone": "GMT1",
+      "elevation": 2481,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "London 8",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.308728521319814,
+        "longitude": -0.6286491021822794
+      },
+      "population": 9573511,
+      "timezone": "GMT6",
+      "elevation": 870,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Tokyo 8",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.33772265668602,
+        "longitude": 139.2899705604846
+      },
+      "population": 37014145,
+      "timezone": "GMT11",
+      "elevation": 1704,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Paris 8",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.10208776451435,
+        "longitude": 1.740208283084971
+      },
+      "population": 2049211,
+      "timezone": "GMT0",
+      "elevation": 2023,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Sydney 8",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -32.927151674554686,
+        "longitude": 150.88921538332457
+      },
+      "population": 5519300,
+      "timezone": "GMT1",
+      "elevation": 2189,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "New York 9",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.1160131912759,
+        "longitude": -74.99876325855412
+      },
+      "population": 8438170,
+      "timezone": "GMT-2",
+      "elevation": 1442,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "London 9",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.69012235986154,
+        "longitude": -0.3144510081169677
+      },
+      "population": 9588566,
+      "timezone": "GMT11",
+      "elevation": 999,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Tokyo 9",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.81596343430068,
+        "longitude": 140.2156494108108
+      },
+      "population": 37409247,
+      "timezone": "GMT0",
+      "elevation": 2750,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Paris 9",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.84206575776559,
+        "longitude": 2.8134484061542206
+      },
+      "population": 1933651,
+      "timezone": "GMT-2",
+      "elevation": 2841,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Sydney 9",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.15886999361735,
+        "longitude": 150.93909695001952
+      },
+      "population": 5088586,
+      "timezone": "GMT-9",
+      "elevation": 403,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "New York 10",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.78779885608428,
+        "longitude": -73.8180906928003
+      },
+      "population": 8828690,
+      "timezone": "GMT1",
+      "elevation": 924,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "London 10",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.71576398632535,
+        "longitude": -0.021659976381182083
+      },
+      "population": 9715835,
+      "timezone": "GMT-1",
+      "elevation": 2108,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Tokyo 10",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.17498923323295,
+        "longitude": 140.070552268082
+      },
+      "population": 37699014,
+      "timezone": "GMT2",
+      "elevation": 1045,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Paris 10",
+      "country": "France",
+      "coordinates": {
+        "latitude": 47.98971110197263,
+        "longitude": 3.0634794735277526
+      },
+      "population": 1862901,
+      "timezone": "GMT-1",
+      "elevation": 186,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Sydney 10",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.65941072502693,
+        "longitude": 151.78490362662498
+      },
+      "population": 5206103,
+      "timezone": "GMT-8",
+      "elevation": 2067,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "New York 11",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.57782625933698,
+        "longitude": -74.60164820753889
+      },
+      "population": 8581122,
+      "timezone": "GMT5",
+      "elevation": 850,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "London 11",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.483519571703056,
+        "longitude": 0.6126974673190765
+      },
+      "population": 9800261,
+      "timezone": "GMT-6",
+      "elevation": 842,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Tokyo 11",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.15153496519757,
+        "longitude": 140.15148363346455
+      },
+      "population": 37567247,
+      "timezone": "GMT1",
+      "elevation": 1746,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Paris 11",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.80656428643558,
+        "longitude": 1.358729114547336
+      },
+      "population": 1687064,
+      "timezone": "GMT8",
+      "elevation": 1681,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Sydney 11",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.38674974453973,
+        "longitude": 151.96501519852055
+      },
+      "population": 5134280,
+      "timezone": "GMT-6",
+      "elevation": 2955,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "New York 12",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.13380196839943,
+        "longitude": -73.56047172341852
+      },
+      "population": 8625155,
+      "timezone": "GMT-10",
+      "elevation": 1899,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "London 12",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.27189720501943,
+        "longitude": 0.3290271602140228
+      },
+      "population": 9305615,
+      "timezone": "GMT-2",
+      "elevation": 2016,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Tokyo 12",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.12561145913769,
+        "longitude": 139.61211952793352
+      },
+      "population": 37874707,
+      "timezone": "GMT11",
+      "elevation": 1994,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Paris 12",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.52961160734236,
+        "longitude": 2.3022741601535532
+      },
+      "population": 2590468,
+      "timezone": "GMT6",
+      "elevation": 159,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Sydney 12",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.47161649287824,
+        "longitude": 150.87150059563348
+      },
+      "population": 5580013,
+      "timezone": "GMT7",
+      "elevation": 812,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "New York 13",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.92597073967148,
+        "longitude": -74.56614914235674
+      },
+      "population": 8556229,
+      "timezone": "GMT5",
+      "elevation": 1029,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "London 13",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.80778025352143,
+        "longitude": 0.5919779529311752
+      },
+      "population": 9478612,
+      "timezone": "GMT1",
+      "elevation": 2964,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Tokyo 13",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.54259570956327,
+        "longitude": 140.2589330315555
+      },
+      "population": 37171361,
+      "timezone": "GMT-3",
+      "elevation": 2874,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Paris 13",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.81413359831123,
+        "longitude": 3.237393121448161
+      },
+      "population": 2129306,
+      "timezone": "GMT-1",
+      "elevation": 417,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Sydney 13",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.782125080800625,
+        "longitude": 151.64945822345865
+      },
+      "population": 5467510,
+      "timezone": "GMT0",
+      "elevation": 2051,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "New York 14",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.45549569503067,
+        "longitude": -74.30646647331163
+      },
+      "population": 7873001,
+      "timezone": "GMT-1",
+      "elevation": 2979,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "London 14",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.315266637301754,
+        "longitude": -0.37878073323008155
+      },
+      "population": 9356254,
+      "timezone": "GMT-5",
+      "elevation": 495,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Tokyo 14",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.71602069830415,
+        "longitude": 139.18499448618073
+      },
+      "population": 37533291,
+      "timezone": "GMT-3",
+      "elevation": 322,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Paris 14",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.72001748126085,
+        "longitude": 1.4134690717565097
+      },
+      "population": 2119034,
+      "timezone": "GMT-6",
+      "elevation": 1013,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Sydney 14",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.065727099184336,
+        "longitude": 150.98155441269606
+      },
+      "population": 5674410,
+      "timezone": "GMT-7",
+      "elevation": 44,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 71,
+      "name": "New York 15",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.3366794238413,
+        "longitude": -74.66894483728582
+      },
+      "population": 8171999,
+      "timezone": "GMT11",
+      "elevation": 1639,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "London 15",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.53067504019274,
+        "longitude": 0.650480452184493
+      },
+      "population": 9682538,
+      "timezone": "GMT5",
+      "elevation": 2797,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Tokyo 15",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.08873622897754,
+        "longitude": 140.35978509695968
+      },
+      "population": 36904133,
+      "timezone": "GMT11",
+      "elevation": 2742,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Paris 15",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.88154751643855,
+        "longitude": 1.456993529942142
+      },
+      "population": 1737601,
+      "timezone": "GMT10",
+      "elevation": 1034,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Sydney 15",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.32187916357468,
+        "longitude": 151.77703508842137
+      },
+      "population": 5567577,
+      "timezone": "GMT-2",
+      "elevation": 2328,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 76,
+      "name": "New York 16",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.600475264443766,
+        "longitude": -74.08293114487591
+      },
+      "population": 8332790,
+      "timezone": "GMT4",
+      "elevation": 1327,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "London 16",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.42124044018245,
+        "longitude": 0.1070654159401884
+      },
+      "population": 9944514,
+      "timezone": "GMT-9",
+      "elevation": 2919,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Tokyo 16",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.37352221462979,
+        "longitude": 140.51815281985915
+      },
+      "population": 37381404,
+      "timezone": "GMT11",
+      "elevation": 1523,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Paris 16",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.427592428883536,
+        "longitude": 1.6231484728585306
+      },
+      "population": 2437471,
+      "timezone": "GMT8",
+      "elevation": 135,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Sydney 16",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.06711176464912,
+        "longitude": 150.801800934139
+      },
+      "population": 5503881,
+      "timezone": "GMT-1",
+      "elevation": 2757,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "New York 17",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.06739862460413,
+        "longitude": -73.27975413471142
+      },
+      "population": 7968559,
+      "timezone": "GMT1",
+      "elevation": 700,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "London 17",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.72745921360041,
+        "longitude": -0.581709388901177
+      },
+      "population": 10008063,
+      "timezone": "GMT1",
+      "elevation": 1145,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Tokyo 17",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.0246973560793,
+        "longitude": 139.76914053304773
+      },
+      "population": 37889687,
+      "timezone": "GMT-11",
+      "elevation": 1450,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Paris 17",
+      "country": "France",
+      "coordinates": {
+        "latitude": 47.961074991393396,
+        "longitude": 3.07388314157897
+      },
+      "population": 2345889,
+      "timezone": "GMT-4",
+      "elevation": 444,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Sydney 17",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.19021536292214,
+        "longitude": 150.32754587049632
+      },
+      "population": 5290120,
+      "timezone": "GMT-5",
+      "elevation": 1742,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "New York 18",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.40066214194637,
+        "longitude": -74.62450761550548
+      },
+      "population": 8617034,
+      "timezone": "GMT2",
+      "elevation": 1840,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 87,
+      "name": "London 18",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.99308158341214,
+        "longitude": 0.4052248549663985
+      },
+      "population": 9399117,
+      "timezone": "GMT4",
+      "elevation": 2078,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Tokyo 18",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.49299119511773,
+        "longitude": 138.8504686787375
+      },
+      "population": 37293231,
+      "timezone": "GMT4",
+      "elevation": 775,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Paris 18",
+      "country": "France",
+      "coordinates": {
+        "latitude": 47.89403399646161,
+        "longitude": 2.7009220170592334
+      },
+      "population": 1884114,
+      "timezone": "GMT7",
+      "elevation": 2898,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Sydney 18",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.82755404733438,
+        "longitude": 151.30714590788358
+      },
+      "population": 5655142,
+      "timezone": "GMT7",
+      "elevation": 1648,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 91,
+      "name": "New York 19",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.551905907208074,
+        "longitude": -74.13969770356043
+      },
+      "population": 8595442,
+      "timezone": "GMT3",
+      "elevation": 778,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 92,
+      "name": "London 19",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.78347814306731,
+        "longitude": -0.4078549165226687
+      },
+      "population": 9515179,
+      "timezone": "GMT-1",
+      "elevation": 2516,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Tokyo 19",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.73916249824924,
+        "longitude": 139.6809846171855
+      },
+      "population": 37619442,
+      "timezone": "GMT6",
+      "elevation": 303,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Paris 19",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.52424211665922,
+        "longitude": 2.3532988655238487
+      },
+      "population": 2330702,
+      "timezone": "GMT-11",
+      "elevation": 234,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Sydney 19",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.378861447794584,
+        "longitude": 150.99112750212757
+      },
+      "population": 5234274,
+      "timezone": "GMT-6",
+      "elevation": 2508,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "New York 20",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.4652321943411,
+        "longitude": -74.57546479588306
+      },
+      "population": 8259083,
+      "timezone": "GMT1",
+      "elevation": 369,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 97,
+      "name": "London 20",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.81402735905621,
+        "longitude": -0.17189039141997595
+      },
+      "population": 10081902,
+      "timezone": "GMT10",
+      "elevation": 1480,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Tokyo 20",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.43283165115907,
+        "longitude": 140.4447944014796
+      },
+      "population": 37509669,
+      "timezone": "GMT6",
+      "elevation": 2915,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Paris 20",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.47170658233051,
+        "longitude": 2.9129581236133655
+      },
+      "population": 2139831,
+      "timezone": "GMT2",
+      "elevation": 159,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Sydney 20",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.785532021810006,
+        "longitude": 150.68000238381805
+      },
+      "population": 5282120,
+      "timezone": "GMT-4",
+      "elevation": 357,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 101,
+      "name": "New York 21",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.76659531863098,
+        "longitude": -74.9268203489517
+      },
+      "population": 8804320,
+      "timezone": "GMT-4",
+      "elevation": 2312,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "London 21",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.85185633635539,
+        "longitude": -0.02916124238151982
+      },
+      "population": 9427955,
+      "timezone": "GMT7",
+      "elevation": 1173,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Tokyo 21",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.67056915910287,
+        "longitude": 139.76187556671422
+      },
+      "population": 37562677,
+      "timezone": "GMT-2",
+      "elevation": 2081,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Paris 21",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.214300868580665,
+        "longitude": 3.256498641933698
+      },
+      "population": 2127873,
+      "timezone": "GMT10",
+      "elevation": 287,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Sydney 21",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.1597181057956,
+        "longitude": 151.36393942710058
+      },
+      "population": 5041088,
+      "timezone": "GMT-2",
+      "elevation": 2601,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 106,
+      "name": "New York 22",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.43440664984666,
+        "longitude": -73.22256307658587
+      },
+      "population": 7895154,
+      "timezone": "GMT6",
+      "elevation": 677,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "London 22",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.124215474326995,
+        "longitude": -0.43452569305511013
+      },
+      "population": 9387688,
+      "timezone": "GMT-7",
+      "elevation": 2878,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Tokyo 22",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.52006192213259,
+        "longitude": 140.1176150167191
+      },
+      "population": 37280066,
+      "timezone": "GMT9",
+      "elevation": 820,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Paris 22",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.312491717807454,
+        "longitude": 3.140801284847274
+      },
+      "population": 2349844,
+      "timezone": "GMT-3",
+      "elevation": 105,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Sydney 22",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.889638224902725,
+        "longitude": 150.42528386414912
+      },
+      "population": 5346205,
+      "timezone": "GMT-2",
+      "elevation": 1014,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 111,
+      "name": "New York 23",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.63040167111432,
+        "longitude": -74.82706416945155
+      },
+      "population": 8599630,
+      "timezone": "GMT11",
+      "elevation": 182,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 112,
+      "name": "London 23",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.52347000960799,
+        "longitude": -1.0559121242515859
+      },
+      "population": 9178664,
+      "timezone": "GMT-1",
+      "elevation": 1440,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Tokyo 23",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.93131239988075,
+        "longitude": 139.61744906748902
+      },
+      "population": 36950743,
+      "timezone": "GMT-3",
+      "elevation": 2735,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Paris 23",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.33486488260702,
+        "longitude": 2.806114780787656
+      },
+      "population": 2341798,
+      "timezone": "GMT0",
+      "elevation": 2473,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Sydney 23",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.39716353227823,
+        "longitude": 151.69573690543305
+      },
+      "population": 5591500,
+      "timezone": "GMT-6",
+      "elevation": 2546,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 116,
+      "name": "New York 24",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.09125903031099,
+        "longitude": -74.06023326496346
+      },
+      "population": 7840745,
+      "timezone": "GMT-5",
+      "elevation": 1332,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 117,
+      "name": "London 24",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.164272189882624,
+        "longitude": 0.6988642811312863
+      },
+      "population": 9878327,
+      "timezone": "GMT-11",
+      "elevation": 1946,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Tokyo 24",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.97993804308796,
+        "longitude": 140.28064254074351
+      },
+      "population": 37744891,
+      "timezone": "GMT-6",
+      "elevation": 1139,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Paris 24",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.192573385312144,
+        "longitude": 3.2370329362098715
+      },
+      "population": 1933759,
+      "timezone": "GMT-9",
+      "elevation": 1573,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Sydney 24",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.69606807124066,
+        "longitude": 150.27651274271918
+      },
+      "population": 4973272,
+      "timezone": "GMT-5",
+      "elevation": 1616,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 121,
+      "name": "New York 25",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.67524956554127,
+        "longitude": -73.7575756133881
+      },
+      "population": 8417379,
+      "timezone": "GMT7",
+      "elevation": 2483,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "London 25",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.904196636712875,
+        "longitude": -0.4077559632463498
+      },
+      "population": 9647349,
+      "timezone": "GMT1",
+      "elevation": 2868,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Tokyo 25",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.25021806648322,
+        "longitude": 139.56410192966024
+      },
+      "population": 37742708,
+      "timezone": "GMT-1",
+      "elevation": 1589,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Paris 25",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.504408645282865,
+        "longitude": 1.5556678750013109
+      },
+      "population": 2520100,
+      "timezone": "GMT8",
+      "elevation": 2085,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Sydney 25",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.249202640419156,
+        "longitude": 151.3248596466471
+      },
+      "population": 5493719,
+      "timezone": "GMT11",
+      "elevation": 478,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 126,
+      "name": "New York 26",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.98221474445958,
+        "longitude": -73.98470267079443
+      },
+      "population": 8380286,
+      "timezone": "GMT-1",
+      "elevation": 1244,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 127,
+      "name": "London 26",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.13708103150253,
+        "longitude": -0.655167916955944
+      },
+      "population": 9935581,
+      "timezone": "GMT9",
+      "elevation": 1424,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Tokyo 26",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.67562631427975,
+        "longitude": 138.67380099982145
+      },
+      "population": 37100863,
+      "timezone": "GMT2",
+      "elevation": 2003,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Paris 26",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.04926900434609,
+        "longitude": 1.8214662762224896
+      },
+      "population": 2428353,
+      "timezone": "GMT-9",
+      "elevation": 1232,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Sydney 26",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.24620484978338,
+        "longitude": 151.9100248832562
+      },
+      "population": 5211438,
+      "timezone": "GMT-9",
+      "elevation": 503,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 131,
+      "name": "New York 27",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.769369750564294,
+        "longitude": -73.20582764980155
+      },
+      "population": 7922986,
+      "timezone": "GMT-10",
+      "elevation": 697,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 132,
+      "name": "London 27",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.054124040835184,
+        "longitude": -0.07131308701753034
+      },
+      "population": 10079222,
+      "timezone": "GMT-7",
+      "elevation": 2969,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Tokyo 27",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.0261782166153,
+        "longitude": 139.27664676217535
+      },
+      "population": 37003781,
+      "timezone": "GMT-12",
+      "elevation": 736,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Paris 27",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.42196456701565,
+        "longitude": 2.083562757513948
+      },
+      "population": 2387360,
+      "timezone": "GMT3",
+      "elevation": 150,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Sydney 27",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.23208319885635,
+        "longitude": 150.75633522287902
+      },
+      "population": 5597052,
+      "timezone": "GMT1",
+      "elevation": 485,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 136,
+      "name": "New York 28",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.796026083280836,
+        "longitude": -74.97929529387099
+      },
+      "population": 8291327,
+      "timezone": "GMT5",
+      "elevation": 2182,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 137,
+      "name": "London 28",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.34488389425366,
+        "longitude": -0.7580676216984911
+      },
+      "population": 9367111,
+      "timezone": "GMT2",
+      "elevation": 2925,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Tokyo 28",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.44512119382027,
+        "longitude": 140.01864743292853
+      },
+      "population": 36970927,
+      "timezone": "GMT-6",
+      "elevation": 1996,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Paris 28",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.7493411714705,
+        "longitude": 1.722804392526074
+      },
+      "population": 2038378,
+      "timezone": "GMT4",
+      "elevation": 1936,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Sydney 28",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.096894045709114,
+        "longitude": 151.51296065727757
+      },
+      "population": 4837464,
+      "timezone": "GMT-6",
+      "elevation": 2371,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 141,
+      "name": "New York 29",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.32571500221177,
+        "longitude": -74.19919741546745
+      },
+      "population": 8834370,
+      "timezone": "GMT-6",
+      "elevation": 2852,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 142,
+      "name": "London 29",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.389673841490925,
+        "longitude": 0.656825386061041
+      },
+      "population": 9301561,
+      "timezone": "GMT-9",
+      "elevation": 2797,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Tokyo 29",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.861095453035986,
+        "longitude": 140.3857852452516
+      },
+      "population": 37468365,
+      "timezone": "GMT8",
+      "elevation": 1172,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Paris 29",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.18979462500526,
+        "longitude": 2.4537137361324666
+      },
+      "population": 2633974,
+      "timezone": "GMT-12",
+      "elevation": 2949,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Sydney 29",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.51274078370562,
+        "longitude": 151.4967054020138
+      },
+      "population": 5435503,
+      "timezone": "GMT2",
+      "elevation": 2571,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 146,
+      "name": "New York 30",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.67296126369296,
+        "longitude": -73.64645234948549
+      },
+      "population": 8292206,
+      "timezone": "GMT4",
+      "elevation": 623,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 147,
+      "name": "London 30",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.39396948652596,
+        "longitude": 0.739888165599572
+      },
+      "population": 9566635,
+      "timezone": "GMT-3",
+      "elevation": 189,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Tokyo 30",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.96234812109499,
+        "longitude": 139.0533521557928
+      },
+      "population": 37401807,
+      "timezone": "GMT-12",
+      "elevation": 668,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Paris 30",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.06339018226344,
+        "longitude": 2.0799496543775193
+      },
+      "population": 1787303,
+      "timezone": "GMT11",
+      "elevation": 1881,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Sydney 30",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.328729613804185,
+        "longitude": 151.368223394466
+      },
+      "population": 5752691,
+      "timezone": "GMT-1",
+      "elevation": 815,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 151,
+      "name": "New York 31",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.29135285272975,
+        "longitude": -74.3348768679402
+      },
+      "population": 7931461,
+      "timezone": "GMT-8",
+      "elevation": 1144,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 152,
+      "name": "London 31",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.218804968701676,
+        "longitude": -0.7821672572479891
+      },
+      "population": 9788809,
+      "timezone": "GMT10",
+      "elevation": 1750,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 153,
+      "name": "Tokyo 31",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.54768922775497,
+        "longitude": 139.1756084947154
+      },
+      "population": 37473066,
+      "timezone": "GMT10",
+      "elevation": 127,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 154,
+      "name": "Paris 31",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.72138734643027,
+        "longitude": 3.1996382970458104
+      },
+      "population": 2150022,
+      "timezone": "GMT6",
+      "elevation": 636,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 155,
+      "name": "Sydney 31",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -32.98458828142131,
+        "longitude": 151.8205385664111
+      },
+      "population": 5427550,
+      "timezone": "GMT-2",
+      "elevation": 182,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 156,
+      "name": "New York 32",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.248261820202075,
+        "longitude": -73.96436921523441
+      },
+      "population": 7935690,
+      "timezone": "GMT10",
+      "elevation": 2822,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 157,
+      "name": "London 32",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.145400668227545,
+        "longitude": -1.1240168864824283
+      },
+      "population": 10072232,
+      "timezone": "GMT1",
+      "elevation": 2095,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 158,
+      "name": "Tokyo 32",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.93141296891694,
+        "longitude": 139.46484320868376
+      },
+      "population": 37471740,
+      "timezone": "GMT10",
+      "elevation": 2416,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Paris 32",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.403443020568275,
+        "longitude": 2.414195835784385
+      },
+      "population": 2054458,
+      "timezone": "GMT6",
+      "elevation": 2660,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 160,
+      "name": "Sydney 32",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.637572155597745,
+        "longitude": 151.67403128506652
+      },
+      "population": 5056222,
+      "timezone": "GMT-8",
+      "elevation": 1586,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 161,
+      "name": "New York 33",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.751632464253305,
+        "longitude": -73.37784536125449
+      },
+      "population": 8471327,
+      "timezone": "GMT-5",
+      "elevation": 741,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 162,
+      "name": "London 33",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.43985352460481,
+        "longitude": -0.15475149764643867
+      },
+      "population": 10147680,
+      "timezone": "GMT-6",
+      "elevation": 944,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 163,
+      "name": "Tokyo 33",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.30706475222477,
+        "longitude": 139.6446662186161
+      },
+      "population": 37526160,
+      "timezone": "GMT-2",
+      "elevation": 1432,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 164,
+      "name": "Paris 33",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.783927631835894,
+        "longitude": 2.2673125778010172
+      },
+      "population": 2171676,
+      "timezone": "GMT4",
+      "elevation": 411,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 165,
+      "name": "Sydney 33",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.73832996571155,
+        "longitude": 151.34524703141588
+      },
+      "population": 5706179,
+      "timezone": "GMT-7",
+      "elevation": 2485,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 166,
+      "name": "New York 34",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 41.21477862694108,
+        "longitude": -74.27719145675565
+      },
+      "population": 8428750,
+      "timezone": "GMT9",
+      "elevation": 2855,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 167,
+      "name": "London 34",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.958615999470226,
+        "longitude": -0.573620401026448
+      },
+      "population": 9645730,
+      "timezone": "GMT-1",
+      "elevation": 1584,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Tokyo 34",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.79006212332399,
+        "longitude": 140.50807023316418
+      },
+      "population": 37412452,
+      "timezone": "GMT-2",
+      "elevation": 1243,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Paris 34",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.704953328542274,
+        "longitude": 2.6341940486621747
+      },
+      "population": 2149300,
+      "timezone": "GMT-10",
+      "elevation": 2572,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Sydney 34",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.40453846463191,
+        "longitude": 151.4973594711933
+      },
+      "population": 5734630,
+      "timezone": "GMT-6",
+      "elevation": 1443,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 171,
+      "name": "New York 35",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.47027983169283,
+        "longitude": -75.00455729720343
+      },
+      "population": 8769832,
+      "timezone": "GMT7",
+      "elevation": 2521,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 172,
+      "name": "London 35",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 52.32499327282008,
+        "longitude": -0.6892389700055251
+      },
+      "population": 9224885,
+      "timezone": "GMT1",
+      "elevation": 1400,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 173,
+      "name": "Tokyo 35",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 36.001374767730844,
+        "longitude": 140.05388528342104
+      },
+      "population": 37207710,
+      "timezone": "GMT-7",
+      "elevation": 1777,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Paris 35",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.23708930389691,
+        "longitude": 2.837469539693955
+      },
+      "population": 1902657,
+      "timezone": "GMT-1",
+      "elevation": 2432,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 175,
+      "name": "Sydney 35",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.52342152644105,
+        "longitude": 151.22304714858862
+      },
+      "population": 5334963,
+      "timezone": "GMT-6",
+      "elevation": 768,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 176,
+      "name": "New York 36",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.39581186482816,
+        "longitude": -74.18822209212755
+      },
+      "population": 8800960,
+      "timezone": "GMT-1",
+      "elevation": 593,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 177,
+      "name": "London 36",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.602183629704975,
+        "longitude": -0.7711212826239492
+      },
+      "population": 9792388,
+      "timezone": "GMT-3",
+      "elevation": 2907,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 178,
+      "name": "Tokyo 36",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.44475509156555,
+        "longitude": 140.20053200260952
+      },
+      "population": 37079465,
+      "timezone": "GMT5",
+      "elevation": 818,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Paris 36",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.113880118896034,
+        "longitude": 2.314938828821936
+      },
+      "population": 1987325,
+      "timezone": "GMT-6",
+      "elevation": 1004,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Sydney 36",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.82275163940936,
+        "longitude": 151.70441123279997
+      },
+      "population": 5207813,
+      "timezone": "GMT4",
+      "elevation": 592,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 181,
+      "name": "New York 37",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.72905424038199,
+        "longitude": -74.90017483515618
+      },
+      "population": 8546534,
+      "timezone": "GMT7",
+      "elevation": 318,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 182,
+      "name": "London 37",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.67905075785829,
+        "longitude": 0.3187120323003775
+      },
+      "population": 9699307,
+      "timezone": "GMT0",
+      "elevation": 2991,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Tokyo 37",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.86734878590031,
+        "longitude": 140.6241486664014
+      },
+      "population": 37674344,
+      "timezone": "GMT-1",
+      "elevation": 802,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 184,
+      "name": "Paris 37",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.726174001511716,
+        "longitude": 1.7856728778544548
+      },
+      "population": 2168129,
+      "timezone": "GMT-7",
+      "elevation": 1244,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 185,
+      "name": "Sydney 37",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.53005657435097,
+        "longitude": 151.57428415376657
+      },
+      "population": 5793397,
+      "timezone": "GMT6",
+      "elevation": 1850,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 186,
+      "name": "New York 38",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 39.89412592939385,
+        "longitude": -73.31715021868885
+      },
+      "population": 8287566,
+      "timezone": "GMT11",
+      "elevation": 1366,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 187,
+      "name": "London 38",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 51.08596195230772,
+        "longitude": 0.08671398121353927
+      },
+      "population": 9989396,
+      "timezone": "GMT11",
+      "elevation": 2561,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 188,
+      "name": "Tokyo 38",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 34.901034795323156,
+        "longitude": 138.8095170938941
+      },
+      "population": 37419130,
+      "timezone": "GMT2",
+      "elevation": 473,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 189,
+      "name": "Paris 38",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.945979337301125,
+        "longitude": 2.4669614753549522
+      },
+      "population": 2538794,
+      "timezone": "GMT6",
+      "elevation": 1716,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 190,
+      "name": "Sydney 38",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.062604025448564,
+        "longitude": 150.6834619869361
+      },
+      "population": 5146984,
+      "timezone": "GMT4",
+      "elevation": 728,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 191,
+      "name": "New York 39",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.69486488630221,
+        "longitude": -73.70858201421544
+      },
+      "population": 8609941,
+      "timezone": "GMT4",
+      "elevation": 846,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1"
+      ]
+    },
+    {
+      "id": 192,
+      "name": "London 39",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.905833449932885,
+        "longitude": 0.7236500276099985
+      },
+      "population": 9861954,
+      "timezone": "GMT-12",
+      "elevation": 486,
+      "climate": "Mediterranean",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 193,
+      "name": "Tokyo 39",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.584515873580095,
+        "longitude": 140.21774236309074
+      },
+      "population": 37131578,
+      "timezone": "GMT-8",
+      "elevation": 2630,
+      "climate": "Desert",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 194,
+      "name": "Paris 39",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.667121989593,
+        "longitude": 3.1239282073623436
+      },
+      "population": 2030796,
+      "timezone": "GMT11",
+      "elevation": 662,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 195,
+      "name": "Sydney 39",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -33.4658289553948,
+        "longitude": 151.43882677316427
+      },
+      "population": 5657268,
+      "timezone": "GMT-9",
+      "elevation": 1325,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 196,
+      "name": "New York 40",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.22106335530451,
+        "longitude": -74.00343101232261
+      },
+      "population": 8063308,
+      "timezone": "GMT-10",
+      "elevation": 2310,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    },
+    {
+      "id": 197,
+      "name": "London 40",
+      "country": "UK",
+      "coordinates": {
+        "latitude": 50.737936977438416,
+        "longitude": 0.14886485292473042
+      },
+      "population": 9744285,
+      "timezone": "GMT-1",
+      "elevation": 2975,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4",
+        "Landmark 5"
+      ]
+    },
+    {
+      "id": 198,
+      "name": "Tokyo 40",
+      "country": "Japan",
+      "coordinates": {
+        "latitude": 35.86669131796057,
+        "longitude": 139.79803259650294
+      },
+      "population": 37374475,
+      "timezone": "GMT-5",
+      "elevation": 371,
+      "climate": "Temperate",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2"
+      ]
+    },
+    {
+      "id": 199,
+      "name": "Paris 40",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.03035006451201,
+        "longitude": 3.2080533026137488
+      },
+      "population": 2654186,
+      "timezone": "GMT-10",
+      "elevation": 2359,
+      "climate": "Continental",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3"
+      ]
+    },
+    {
+      "id": 200,
+      "name": "Sydney 40",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -34.05838047956088,
+        "longitude": 150.3829542080553
+      },
+      "population": 5338984,
+      "timezone": "GMT10",
+      "elevation": 1135,
+      "climate": "Tropical",
+      "landmarks": [
+        "Landmark 1",
+        "Landmark 2",
+        "Landmark 3",
+        "Landmark 4"
+      ]
+    }
+  ],
+  "meta": {
+    "totalCities": 200,
+    "countries": 5,
+    "generatedAt": "2026-07-29T07:15:05.498Z"
+  }
+}

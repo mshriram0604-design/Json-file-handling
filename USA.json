@@ -1,0 +1,686 @@
+{
+    "citydict": [
+        {
+            "id": 1,
+            "name": "New York 1",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.541639985121776,
+                "longitude": -73.8757967472119
+            },
+            "population": 7868136,
+            "timezone": "GMT0",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "New York 2",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.91230935269956,
+                "longitude": -73.85171253086682
+            },
+            "population": 8686240,
+            "timezone": "GMT7",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 11,
+            "name": "New York 3",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.01051146720933,
+                "longitude": -74.67184345316413
+            },
+            "population": 7971074,
+            "timezone": "GMT1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 16,
+            "name": "New York 4",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.97539855754783,
+                "longitude": -74.44562408589174
+            },
+            "population": 7867745,
+            "timezone": "GMT7",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 21,
+            "name": "New York 5",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.99443145052324,
+                "longitude": -73.8135181426207
+            },
+            "population": 8741060,
+            "timezone": "GMT3",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 26,
+            "name": "New York 6",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.042541930334735,
+                "longitude": -74.93499573705887
+            },
+            "population": 8224137,
+            "timezone": "GMT9",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 31,
+            "name": "New York 7",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.16119532146068,
+                "longitude": -73.30244795039036
+            },
+            "population": 8627075,
+            "timezone": "GMT1",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 36,
+            "name": "New York 8",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.94645658422489,
+                "longitude": -73.33460399714829
+            },
+            "population": 8810330,
+            "timezone": "GMT1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 41,
+            "name": "New York 9",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.1160131912759,
+                "longitude": -74.99876325855412
+            },
+            "population": 8438170,
+            "timezone": "GMT-2",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 46,
+            "name": "New York 10",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.78779885608428,
+                "longitude": -73.8180906928003
+            },
+            "population": 8828690,
+            "timezone": "GMT1",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 51,
+            "name": "New York 11",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.57782625933698,
+                "longitude": -74.60164820753889
+            },
+            "population": 8581122,
+            "timezone": "GMT5",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 56,
+            "name": "New York 12",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.13380196839943,
+                "longitude": -73.56047172341852
+            },
+            "population": 8625155,
+            "timezone": "GMT-10",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 61,
+            "name": "New York 13",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.92597073967148,
+                "longitude": -74.56614914235674
+            },
+            "population": 8556229,
+            "timezone": "GMT5",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 66,
+            "name": "New York 14",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.45549569503067,
+                "longitude": -74.30646647331163
+            },
+            "population": 7873001,
+            "timezone": "GMT-1",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 71,
+            "name": "New York 15",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.3366794238413,
+                "longitude": -74.66894483728582
+            },
+            "population": 8171999,
+            "timezone": "GMT11",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 76,
+            "name": "New York 16",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.600475264443766,
+                "longitude": -74.08293114487591
+            },
+            "population": 8332790,
+            "timezone": "GMT4",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 81,
+            "name": "New York 17",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.06739862460413,
+                "longitude": -73.27975413471142
+            },
+            "population": 7968559,
+            "timezone": "GMT1",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 86,
+            "name": "New York 18",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.40066214194637,
+                "longitude": -74.62450761550548
+            },
+            "population": 8617034,
+            "timezone": "GMT2",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 91,
+            "name": "New York 19",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.551905907208074,
+                "longitude": -74.13969770356043
+            },
+            "population": 8595442,
+            "timezone": "GMT3",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 96,
+            "name": "New York 20",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.4652321943411,
+                "longitude": -74.57546479588306
+            },
+            "population": 8259083,
+            "timezone": "GMT1",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 101,
+            "name": "New York 21",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.76659531863098,
+                "longitude": -74.9268203489517
+            },
+            "population": 8804320,
+            "timezone": "GMT-4",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 106,
+            "name": "New York 22",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.43440664984666,
+                "longitude": -73.22256307658587
+            },
+            "population": 7895154,
+            "timezone": "GMT6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 111,
+            "name": "New York 23",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.63040167111432,
+                "longitude": -74.82706416945155
+            },
+            "population": 8599630,
+            "timezone": "GMT11",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 116,
+            "name": "New York 24",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.09125903031099,
+                "longitude": -74.06023326496346
+            },
+            "population": 7840745,
+            "timezone": "GMT-5",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 121,
+            "name": "New York 25",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.67524956554127,
+                "longitude": -73.7575756133881
+            },
+            "population": 8417379,
+            "timezone": "GMT7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 126,
+            "name": "New York 26",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.98221474445958,
+                "longitude": -73.98470267079443
+            },
+            "population": 8380286,
+            "timezone": "GMT-1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 131,
+            "name": "New York 27",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.769369750564294,
+                "longitude": -73.20582764980155
+            },
+            "population": 7922986,
+            "timezone": "GMT-10",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 136,
+            "name": "New York 28",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.796026083280836,
+                "longitude": -74.97929529387099
+            },
+            "population": 8291327,
+            "timezone": "GMT5",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 141,
+            "name": "New York 29",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.32571500221177,
+                "longitude": -74.19919741546745
+            },
+            "population": 8834370,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 146,
+            "name": "New York 30",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.67296126369296,
+                "longitude": -73.64645234948549
+            },
+            "population": 8292206,
+            "timezone": "GMT4",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 151,
+            "name": "New York 31",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.29135285272975,
+                "longitude": -74.3348768679402
+            },
+            "population": 7931461,
+            "timezone": "GMT-8",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 156,
+            "name": "New York 32",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.248261820202075,
+                "longitude": -73.96436921523441
+            },
+            "population": 7935690,
+            "timezone": "GMT10",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 161,
+            "name": "New York 33",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.751632464253305,
+                "longitude": -73.37784536125449
+            },
+            "population": 8471327,
+            "timezone": "GMT-5",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 166,
+            "name": "New York 34",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 41.21477862694108,
+                "longitude": -74.27719145675565
+            },
+            "population": 8428750,
+            "timezone": "GMT9",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 171,
+            "name": "New York 35",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.47027983169283,
+                "longitude": -75.00455729720343
+            },
+            "population": 8769832,
+            "timezone": "GMT7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 176,
+            "name": "New York 36",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.39581186482816,
+                "longitude": -74.18822209212755
+            },
+            "population": 8800960,
+            "timezone": "GMT-1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 181,
+            "name": "New York 37",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.72905424038199,
+                "longitude": -74.90017483515618
+            },
+            "population": 8546534,
+            "timezone": "GMT7",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 186,
+            "name": "New York 38",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 39.89412592939385,
+                "longitude": -73.31715021868885
+            },
+            "population": 8287566,
+            "timezone": "GMT11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 191,
+            "name": "New York 39",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.69486488630221,
+                "longitude": -73.70858201421544
+            },
+            "population": 8609941,
+            "timezone": "GMT4",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 196,
+            "name": "New York 40",
+            "country": "USA",
+            "coordinates": {
+                "latitude": 40.22106335530451,
+                "longitude": -74.00343101232261
+            },
+            "population": 8063308,
+            "timezone": "GMT-10",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        }
+    ]
+}

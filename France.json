@@ -1,0 +1,681 @@
+{
+    "citydict": [
+        {
+            "id": 4,
+            "name": "Paris 1",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.578845196496324,
+                "longitude": 2.7158750566789025
+            },
+            "population": 2436215,
+            "timezone": "GMT8",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Paris 2",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.7411990687624,
+                "longitude": 2.6155284005176567
+            },
+            "population": 1692225,
+            "timezone": "GMT-12",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 14,
+            "name": "Paris 3",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.73520701202388,
+                "longitude": 2.67728647092438
+            },
+            "population": 1794107,
+            "timezone": "GMT11",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Paris 4",
+            "country": "France",
+            "coordinates": {
+                "latitude": 47.88772265765532,
+                "longitude": 1.679180379992947
+            },
+            "population": 1675576,
+            "timezone": "GMT5",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 24,
+            "name": "Paris 5",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.0246691595919,
+                "longitude": 2.3245970868672714
+            },
+            "population": 1918975,
+            "timezone": "GMT6",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 29,
+            "name": "Paris 6",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.55716788163062,
+                "longitude": 1.5509208383350241
+            },
+            "population": 2457262,
+            "timezone": "GMT7",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 34,
+            "name": "Paris 7",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.76689338119353,
+                "longitude": 2.6600085560118654
+            },
+            "population": 2190361,
+            "timezone": "GMT-6",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 39,
+            "name": "Paris 8",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.10208776451435,
+                "longitude": 1.740208283084971
+            },
+            "population": 2049211,
+            "timezone": "GMT0",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 44,
+            "name": "Paris 9",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.84206575776559,
+                "longitude": 2.8134484061542206
+            },
+            "population": 1933651,
+            "timezone": "GMT-2",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 49,
+            "name": "Paris 10",
+            "country": "France",
+            "coordinates": {
+                "latitude": 47.98971110197263,
+                "longitude": 3.0634794735277526
+            },
+            "population": 1862901,
+            "timezone": "GMT-1",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 54,
+            "name": "Paris 11",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.80656428643558,
+                "longitude": 1.358729114547336
+            },
+            "population": 1687064,
+            "timezone": "GMT8",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 59,
+            "name": "Paris 12",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.52961160734236,
+                "longitude": 2.3022741601535532
+            },
+            "population": 2590468,
+            "timezone": "GMT6",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 64,
+            "name": "Paris 13",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.81413359831123,
+                "longitude": 3.237393121448161
+            },
+            "population": 2129306,
+            "timezone": "GMT-1",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 69,
+            "name": "Paris 14",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.72001748126085,
+                "longitude": 1.4134690717565097
+            },
+            "population": 2119034,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 74,
+            "name": "Paris 15",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.88154751643855,
+                "longitude": 1.456993529942142
+            },
+            "population": 1737601,
+            "timezone": "GMT10",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 79,
+            "name": "Paris 16",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.427592428883536,
+                "longitude": 1.6231484728585306
+            },
+            "population": 2437471,
+            "timezone": "GMT8",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 84,
+            "name": "Paris 17",
+            "country": "France",
+            "coordinates": {
+                "latitude": 47.961074991393396,
+                "longitude": 3.07388314157897
+            },
+            "population": 2345889,
+            "timezone": "GMT-4",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 89,
+            "name": "Paris 18",
+            "country": "France",
+            "coordinates": {
+                "latitude": 47.89403399646161,
+                "longitude": 2.7009220170592334
+            },
+            "population": 1884114,
+            "timezone": "GMT7",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 94,
+            "name": "Paris 19",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.52424211665922,
+                "longitude": 2.3532988655238487
+            },
+            "population": 2330702,
+            "timezone": "GMT-11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 99,
+            "name": "Paris 20",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.47170658233051,
+                "longitude": 2.9129581236133655
+            },
+            "population": 2139831,
+            "timezone": "GMT2",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 104,
+            "name": "Paris 21",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.214300868580665,
+                "longitude": 3.256498641933698
+            },
+            "population": 2127873,
+            "timezone": "GMT10",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 109,
+            "name": "Paris 22",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.312491717807454,
+                "longitude": 3.140801284847274
+            },
+            "population": 2349844,
+            "timezone": "GMT-3",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 114,
+            "name": "Paris 23",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.33486488260702,
+                "longitude": 2.806114780787656
+            },
+            "population": 2341798,
+            "timezone": "GMT0",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 119,
+            "name": "Paris 24",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.192573385312144,
+                "longitude": 3.2370329362098715
+            },
+            "population": 1933759,
+            "timezone": "GMT-9",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 124,
+            "name": "Paris 25",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.504408645282865,
+                "longitude": 1.5556678750013109
+            },
+            "population": 2520100,
+            "timezone": "GMT8",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 129,
+            "name": "Paris 26",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.04926900434609,
+                "longitude": 1.8214662762224896
+            },
+            "population": 2428353,
+            "timezone": "GMT-9",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 134,
+            "name": "Paris 27",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.42196456701565,
+                "longitude": 2.083562757513948
+            },
+            "population": 2387360,
+            "timezone": "GMT3",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 139,
+            "name": "Paris 28",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.7493411714705,
+                "longitude": 1.722804392526074
+            },
+            "population": 2038378,
+            "timezone": "GMT4",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 144,
+            "name": "Paris 29",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.18979462500526,
+                "longitude": 2.4537137361324666
+            },
+            "population": 2633974,
+            "timezone": "GMT-12",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 149,
+            "name": "Paris 30",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.06339018226344,
+                "longitude": 2.0799496543775193
+            },
+            "population": 1787303,
+            "timezone": "GMT11",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 154,
+            "name": "Paris 31",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.72138734643027,
+                "longitude": 3.1996382970458104
+            },
+            "population": 2150022,
+            "timezone": "GMT6",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 159,
+            "name": "Paris 32",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.403443020568275,
+                "longitude": 2.414195835784385
+            },
+            "population": 2054458,
+            "timezone": "GMT6",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 164,
+            "name": "Paris 33",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.783927631835894,
+                "longitude": 2.2673125778010172
+            },
+            "population": 2171676,
+            "timezone": "GMT4",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 169,
+            "name": "Paris 34",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.704953328542274,
+                "longitude": 2.6341940486621747
+            },
+            "population": 2149300,
+            "timezone": "GMT-10",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 174,
+            "name": "Paris 35",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.23708930389691,
+                "longitude": 2.837469539693955
+            },
+            "population": 1902657,
+            "timezone": "GMT-1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 179,
+            "name": "Paris 36",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.113880118896034,
+                "longitude": 2.314938828821936
+            },
+            "population": 1987325,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 184,
+            "name": "Paris 37",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.726174001511716,
+                "longitude": 1.7856728778544548
+            },
+            "population": 2168129,
+            "timezone": "GMT-7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 189,
+            "name": "Paris 38",
+            "country": "France",
+            "coordinates": {
+                "latitude": 48.945979337301125,
+                "longitude": 2.4669614753549522
+            },
+            "population": 2538794,
+            "timezone": "GMT6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 194,
+            "name": "Paris 39",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.667121989593,
+                "longitude": 3.1239282073623436
+            },
+            "population": 2030796,
+            "timezone": "GMT11",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 199,
+            "name": "Paris 40",
+            "country": "France",
+            "coordinates": {
+                "latitude": 49.03035006451201,
+                "longitude": 3.2080533026137488
+            },
+            "population": 2654186,
+            "timezone": "GMT-10",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        }
+    ]
+}

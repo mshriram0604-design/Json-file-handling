@@ -1,0 +1,691 @@
+{
+    "citydict": [
+        {
+            "id": 5,
+            "name": "Sydney 1",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.68946392162188,
+                "longitude": 151.64460719848088
+            },
+            "population": 5472011,
+            "timezone": "GMT6",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Sydney 2",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.428433997250515,
+                "longitude": 152.1814204118879
+            },
+            "population": 5223016,
+            "timezone": "GMT7",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Sydney 3",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.15339500023038,
+                "longitude": 152.1952309865791
+            },
+            "population": 4905045,
+            "timezone": "GMT-3",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 20,
+            "name": "Sydney 4",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.582243874483694,
+                "longitude": 150.91960791172284
+            },
+            "population": 5028369,
+            "timezone": "GMT-11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 25,
+            "name": "Sydney 5",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.38715295144961,
+                "longitude": 151.2196791587963
+            },
+            "population": 4937624,
+            "timezone": "GMT-12",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 30,
+            "name": "Sydney 6",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.116054253273305,
+                "longitude": 151.45580107569322
+            },
+            "population": 5066717,
+            "timezone": "GMT-8",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 35,
+            "name": "Sydney 7",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.51107537729569,
+                "longitude": 152.08836237570992
+            },
+            "population": 5131901,
+            "timezone": "GMT-8",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 40,
+            "name": "Sydney 8",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -32.927151674554686,
+                "longitude": 150.88921538332457
+            },
+            "population": 5519300,
+            "timezone": "GMT1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 45,
+            "name": "Sydney 9",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.15886999361735,
+                "longitude": 150.93909695001952
+            },
+            "population": 5088586,
+            "timezone": "GMT-9",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 50,
+            "name": "Sydney 10",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.65941072502693,
+                "longitude": 151.78490362662498
+            },
+            "population": 5206103,
+            "timezone": "GMT-8",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 55,
+            "name": "Sydney 11",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.38674974453973,
+                "longitude": 151.96501519852055
+            },
+            "population": 5134280,
+            "timezone": "GMT-6",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 60,
+            "name": "Sydney 12",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.47161649287824,
+                "longitude": 150.87150059563348
+            },
+            "population": 5580013,
+            "timezone": "GMT7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 65,
+            "name": "Sydney 13",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.782125080800625,
+                "longitude": 151.64945822345865
+            },
+            "population": 5467510,
+            "timezone": "GMT0",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 70,
+            "name": "Sydney 14",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.065727099184336,
+                "longitude": 150.98155441269606
+            },
+            "population": 5674410,
+            "timezone": "GMT-7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 75,
+            "name": "Sydney 15",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.32187916357468,
+                "longitude": 151.77703508842137
+            },
+            "population": 5567577,
+            "timezone": "GMT-2",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 80,
+            "name": "Sydney 16",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.06711176464912,
+                "longitude": 150.801800934139
+            },
+            "population": 5503881,
+            "timezone": "GMT-1",
+            "climate": "Desert",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 85,
+            "name": "Sydney 17",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.19021536292214,
+                "longitude": 150.32754587049632
+            },
+            "population": 5290120,
+            "timezone": "GMT-5",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 90,
+            "name": "Sydney 18",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.82755404733438,
+                "longitude": 151.30714590788358
+            },
+            "population": 5655142,
+            "timezone": "GMT7",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 95,
+            "name": "Sydney 19",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.378861447794584,
+                "longitude": 150.99112750212757
+            },
+            "population": 5234274,
+            "timezone": "GMT-6",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 100,
+            "name": "Sydney 20",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.785532021810006,
+                "longitude": 150.68000238381805
+            },
+            "population": 5282120,
+            "timezone": "GMT-4",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 105,
+            "name": "Sydney 21",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.1597181057956,
+                "longitude": 151.36393942710058
+            },
+            "population": 5041088,
+            "timezone": "GMT-2",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 110,
+            "name": "Sydney 22",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.889638224902725,
+                "longitude": 150.42528386414912
+            },
+            "population": 5346205,
+            "timezone": "GMT-2",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 115,
+            "name": "Sydney 23",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.39716353227823,
+                "longitude": 151.69573690543305
+            },
+            "population": 5591500,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1"
+            ]
+        },
+        {
+            "id": 120,
+            "name": "Sydney 24",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.69606807124066,
+                "longitude": 150.27651274271918
+            },
+            "population": 4973272,
+            "timezone": "GMT-5",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 125,
+            "name": "Sydney 25",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.249202640419156,
+                "longitude": 151.3248596466471
+            },
+            "population": 5493719,
+            "timezone": "GMT11",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 130,
+            "name": "Sydney 26",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.24620484978338,
+                "longitude": 151.9100248832562
+            },
+            "population": 5211438,
+            "timezone": "GMT-9",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 135,
+            "name": "Sydney 27",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.23208319885635,
+                "longitude": 150.75633522287902
+            },
+            "population": 5597052,
+            "timezone": "GMT1",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 140,
+            "name": "Sydney 28",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.096894045709114,
+                "longitude": 151.51296065727757
+            },
+            "population": 4837464,
+            "timezone": "GMT-6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 145,
+            "name": "Sydney 29",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.51274078370562,
+                "longitude": 151.4967054020138
+            },
+            "population": 5435503,
+            "timezone": "GMT2",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 150,
+            "name": "Sydney 30",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.328729613804185,
+                "longitude": 151.368223394466
+            },
+            "population": 5752691,
+            "timezone": "GMT-1",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 155,
+            "name": "Sydney 31",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -32.98458828142131,
+                "longitude": 151.8205385664111
+            },
+            "population": 5427550,
+            "timezone": "GMT-2",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 160,
+            "name": "Sydney 32",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.637572155597745,
+                "longitude": 151.67403128506652
+            },
+            "population": 5056222,
+            "timezone": "GMT-8",
+            "climate": "Continental",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 165,
+            "name": "Sydney 33",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.73832996571155,
+                "longitude": 151.34524703141588
+            },
+            "population": 5706179,
+            "timezone": "GMT-7",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 170,
+            "name": "Sydney 34",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.40453846463191,
+                "longitude": 151.4973594711933
+            },
+            "population": 5734630,
+            "timezone": "GMT-6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 175,
+            "name": "Sydney 35",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.52342152644105,
+                "longitude": 151.22304714858862
+            },
+            "population": 5334963,
+            "timezone": "GMT-6",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 180,
+            "name": "Sydney 36",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.82275163940936,
+                "longitude": 151.70441123279997
+            },
+            "population": 5207813,
+            "timezone": "GMT4",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4",
+                "Landmark 5"
+            ]
+        },
+        {
+            "id": 185,
+            "name": "Sydney 37",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.53005657435097,
+                "longitude": 151.57428415376657
+            },
+            "population": 5793397,
+            "timezone": "GMT6",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        },
+        {
+            "id": 190,
+            "name": "Sydney 38",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.062604025448564,
+                "longitude": 150.6834619869361
+            },
+            "population": 5146984,
+            "timezone": "GMT4",
+            "climate": "Mediterranean",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3"
+            ]
+        },
+        {
+            "id": 195,
+            "name": "Sydney 39",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -33.4658289553948,
+                "longitude": 151.43882677316427
+            },
+            "population": 5657268,
+            "timezone": "GMT-9",
+            "climate": "Temperate",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2"
+            ]
+        },
+        {
+            "id": 200,
+            "name": "Sydney 40",
+            "country": "Australia",
+            "coordinates": {
+                "latitude": -34.05838047956088,
+                "longitude": 150.3829542080553
+            },
+            "population": 5338984,
+            "timezone": "GMT10",
+            "climate": "Tropical",
+            "landmarks": [
+                "Landmark 1",
+                "Landmark 2",
+                "Landmark 3",
+                "Landmark 4"
+            ]
+        }
+    ]
+}
